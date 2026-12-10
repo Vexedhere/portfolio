@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Chethan Sunkan — Frontend Developer · UX Designer · Founder</title>
+<meta name="claude:search" content="Playful warm-editorial portfolio for Chethan Sunkan, a frontend developer, UX designer and founder. Has a mood toggle, a magnetic button, expandable project cards with behind-the-scenes notes, a bento-grid About section with a hot take and a hidden easter egg, and a chat-style contact section.">
+<meta name="description" content="Frontend developer, UX designer and founder. Projects with behind-the-scenes notes, and a contact form that is a chat.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,900;1,9..144,600&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6efe3;--paper:#efe5d3;--card:#fffaf0;--ink:#1d1a16;--muted:#5f574c;--acc:#c9461f;--acc2:#23604f;--sh:4px 4px 0 var(--ink);box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]):not([data-theme="zap"]){--bg:#14110f;--paper:#1c1814;--card:#241f19;--ink:#f4ead8;--muted:#b3a692;--acc:#ff7a4d;--acc2:#6fd0b0}}
+:root[data-theme="dark"]{--bg:#14110f;--paper:#1c1814;--card:#241f19;--ink:#f4ead8;--muted:#b3a692;--acc:#ff7a4d;--acc2:#6fd0b0}
+:root[data-theme="zap"]{--bg:#ffe94d;--paper:#fff3a3;--card:#fff;--ink:#111;--muted:#333;--acc:#ff2d7a;--acc2:#1b4dff}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.6 'Space Grotesk',system-ui,sans-serif;transition:background .4s,color .4s;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:30}
+a{color:inherit}button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+.skip{position:absolute;left:-999px;top:8px;background:var(--ink);color:var(--bg);padding:10px 16px;z-index:99}.skip:focus{left:8px}
+.wrap{width:min(1120px,calc(100% - 40px));margin:auto}
+.mono{font:500 11px 'DM Mono',monospace;letter-spacing:.12em;text-transform:uppercase}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:31;background:var(--bg);border-bottom:2px solid var(--ink)}
+.bar{display:flex;align-items:center;justify-content:space-between;height:64px;gap:12px}
+.logo{font:900 24px Fraunces,serif;text-decoration:none}.logo i{color:var(--acc)}
+nav{display:flex;gap:6px;align-items:center;flex-wrap:wrap}nav a{padding:8px 12px;text-decoration:none;font-weight:500;font-size:14px;border:2px solid transparent}nav a:hover{border-color:var(--ink)}
+.mood{border:2px solid var(--ink);background:var(--card);padding:8px 12px;cursor:pointer;box-shadow:2px 2px 0 var(--ink);font-size:13px;font-weight:700}.mood:active{transform:translate(2px,2px);box-shadow:none}
+.hero{padding:70px 0 60px}
+.pill{display:inline-flex;gap:8px;align-items:center;border:2px solid var(--ink);padding:6px 12px;background:var(--card);margin-bottom:26px}.pill:before{content:"";width:9px;height:9px;border-radius:50%;background:#2fbf71;animation:pulse 1.8s infinite}
+@keyframes pulse{50%{box-shadow:0 0 0 6px #2fbf7133}}
+h1{font:900 clamp(52px,10vw,132px)/.92 Fraunces,serif;letter-spacing:-.04em;margin:0 0 24px}h1 em{font-style:italic;font-weight:600;color:var(--acc);display:inline-block;transform:rotate(-2deg)}
+.sub{font-size:clamp(17px,2.2vw,22px);max-width:640px;margin:0 0 30px;min-height:3.4em}
+.btns{display:flex;gap:14px;flex-wrap:wrap}
+.btn{display:inline-block;border:2px solid var(--ink);padding:15px 24px;font-weight:700;text-decoration:none;background:var(--card);box-shadow:var(--sh);transition:box-shadow .15s,background .2s;cursor:pointer}.btn.p{background:var(--acc);color:#fff}.btn:hover{box-shadow:7px 7px 0 var(--ink)}
+.roles{display:flex;gap:10px;flex-wrap:wrap;margin-top:34px}.roles span{border:2px dashed var(--ink);padding:5px 12px;border-radius:99px}
+section{padding:76px 0;border-top:2px solid var(--ink)}
+h2{font:900 clamp(36px,6vw,68px)/1 Fraunces,serif;letter-spacing:-.03em;margin:8px 0 12px}h2 em{color:var(--acc);font-weight:600}
+.lead{color:var(--muted);max-width:560px;margin:0 0 36px}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;align-items:start}
+.card{background:var(--card);border:2px solid var(--ink);box-shadow:var(--sh);transition:transform .2s,box-shadow .2s}.card:hover{transform:translate(-2px,-2px);box-shadow:7px 7px 0 var(--ink)}
+.top{all:unset;display:block;width:100%;box-sizing:border-box;cursor:pointer;position:relative}.top:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+.sk{display:block;background:var(--paper);border-bottom:2px solid var(--ink);padding:14px}.sk svg{width:100%;height:120px;display:block}.sk *{fill:none;stroke:var(--ink);stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:420}.sk .f{fill:var(--acc);stroke:var(--ink)}
+.card:hover .sk *,.open .sk *{animation:draw 1.1s ease}@keyframes draw{from{stroke-dashoffset:420}to{stroke-dashoffset:0}}
+.meta{display:block;padding:18px 56px 20px 20px}.meta h3{font:900 26px Fraunces,serif;margin:2px 0 4px}.meta p{margin:0;color:var(--muted);font-size:15px}.tag{color:var(--acc);font-weight:700}
+.plus{position:absolute;right:16px;bottom:18px;width:32px;height:32px;border:2px solid var(--ink);display:grid;place-items:center;font-weight:700;background:var(--bg);transition:transform .3s}.open .plus{transform:rotate(45deg);background:var(--acc);color:#fff}
+.panel{display:grid;grid-template-rows:0fr;transition:grid-template-rows .4s}.open .panel{grid-template-rows:1fr}.inner{overflow:hidden}.inner>div{padding:4px 20px 22px;border-top:2px dashed var(--ink)}
+.inner h4{margin:16px 0 8px;font:500 11px 'DM Mono';letter-spacing:.1em;text-transform:uppercase}.inner p{margin:0 0 10px;font-size:15px}
+.ph{font-style:normal;background:var(--acc2);color:#fff;padding:2px 8px;margin-left:8px;letter-spacing:0}
+.links{display:flex;gap:16px;flex-wrap:wrap;margin-top:12px}.links a{font-weight:700;font-size:14px}
+.bento{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.t{border:2px solid var(--ink);background:var(--card);padding:22px;box-shadow:var(--sh);position:relative;overflow:hidden}.t h3{margin:0 0 10px;font:500 11px 'DM Mono';letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.me{grid-column:span 2;grid-row:span 2;background:var(--acc2);color:#fff}.me h3{color:#ffffffbb}.me .big{font:900 clamp(30px,4vw,46px)/1.05 Fraunces,serif;margin:0 0 14px}
+.seal{width:72px;height:72px;border-radius:50%;border:2px solid #fff;display:grid;place-items:center;font:italic 900 26px Fraunces,serif;cursor:pointer;background:transparent;color:#fff;margin-bottom:18px;transition:transform .3s}.seal:hover{transform:rotate(-12deg) scale(1.08)}
+.w2{grid-column:span 2}
+.chips{display:flex;gap:8px;flex-wrap:wrap}.chips span{border:2px solid var(--ink);padding:4px 12px;border-radius:99px;font-size:14px;font-weight:500;transition:transform .2s,background .2s}.chips span:hover{transform:rotate(-3deg) scale(1.06);background:var(--acc);color:#fff}
+.eq{display:flex;gap:4px;align-items:end;height:34px;margin:8px 0}.eq i{width:8px;background:var(--acc);animation:eq 1s ease-in-out infinite;height:30%}.eq i:nth-child(2){animation-delay:.2s}.eq i:nth-child(3){animation-delay:.4s}.eq i:nth-child(4){animation-delay:.1s}.eq i:nth-child(5){animation-delay:.3s}@keyframes eq{50%{height:100%}}
+.hot{background:var(--acc);color:#fff}.hot h3{color:#ffffffcc}.hot q{display:block;font:900 22px/1.2 Fraunces,serif;quotes:"“" "”";margin-bottom:14px;min-height:3.6em}.hot button{background:#fff;color:#111;border:2px solid #111;padding:6px 12px;font-weight:700;cursor:pointer}
+.time{font:900 38px Fraunces,serif;line-height:1}
+.chat{max-width:640px;border:2px solid var(--ink);background:var(--card);box-shadow:var(--sh)}
+.chat header{all:unset;display:flex;gap:10px;align-items:center;padding:12px 16px;border-bottom:2px solid var(--ink);background:var(--paper);font-weight:700}.chat header:before{content:"";width:10px;height:10px;border-radius:50%;background:#2fbf71}
+#log{height:310px;overflow:auto;padding:16px;display:flex;flex-direction:column;gap:10px}
+.msg{max-width:82%;padding:10px 14px;border:2px solid var(--ink);animation:pop .3s}.bot{background:var(--paper);align-self:flex-start;border-radius:14px 14px 14px 2px}.mine{background:var(--acc);color:#fff;align-self:flex-end;border-radius:14px 14px 2px 14px}
+@keyframes pop{from{opacity:0;transform:translateY(8px) scale(.97)}}
+.dots span{display:inline-block;width:7px;height:7px;margin:0 2px;border-radius:50%;background:var(--ink);animation:eq .9s infinite}.dots span:nth-child(2){animation-delay:.15s}.dots span:nth-child(3){animation-delay:.3s}
+.dock{padding:12px 16px;border-top:2px solid var(--ink);display:flex;gap:8px;flex-wrap:wrap}.dock input{flex:1;min-width:160px;border:2px solid var(--ink);background:var(--bg);padding:10px 12px}.dock button,.dock a{border:2px solid var(--ink);background:var(--card);padding:10px 14px;font-weight:700;cursor:pointer;text-decoration:none;font-size:14px}.dock .go{background:var(--acc);color:#fff}
+footer{border-top:2px solid var(--ink);padding:26px 0}.fi{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:14px}.fi button{all:unset;cursor:pointer;opacity:.35}.fi button:focus-visible{opacity:1;outline:3px solid var(--acc)}
+.cur{position:fixed;left:0;top:0;width:30px;height:30px;margin:-15px;border:2px solid var(--acc);border-radius:50%;pointer-events:none;z-index:60;display:grid;place-items:center;font:700 9px 'DM Mono';color:#fff;transition:width .2s,height .2s,margin .2s,background .2s;opacity:0}.cur.on{opacity:1}.cur.big{width:64px;height:64px;margin:-32px;background:var(--acc)}
+#toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,120px);background:var(--ink);color:var(--bg);padding:14px 22px;z-index:70;transition:transform .4s;max-width:90vw;text-align:center;font-weight:700}#toast.show{transform:translate(-50%,0)}
+.cf{position:fixed;top:-20px;z-index:65;pointer-events:none;font-size:26px;animation:fall 2.6s linear forwards}@keyframes fall{to{transform:translate(var(--x),105vh) rotate(var(--r))}}
+@media(max-width:860px){.bento{grid-template-columns:repeat(2,1fr)}.grid{grid-template-columns:1fr}}
+@media(max-width:560px){.bento{grid-template-columns:1fr}.me,.w2{grid-column:auto;grid-row:auto}nav a{display:none}nav .mood{display:block}.hero{padding-top:44px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<!-- Easter eggs: Konami code (↑↑↓↓←→←→BA) or click the "CS." seal 5 times. Edit EMAIL, the playlist, hot takes and the "sample" notes below. -->
+<a class="skip" href="#work">Skip to work</a>
+<header><div class="wrap bar"><a class="logo" href="#top">chethan<i>.</i></a><nav aria-label="Main"><a href="#work">Work</a><a href="#about">About</a><a href="#hi">Say hi</a><a href="https://github.com/Vexedhere" target="_blank" rel="noreferrer">GitHub ↗</a><button class="mood" id="mood" type="button"></button></nav></div></header>
+<main id="top">
+<section class="hero" style="border:0"><div class="wrap">
+<p class="pill mono">Open to collaborations</p>
+<h1>Pixels with <em>opinions.</em></h1>
+<p class="sub" id="sub"></p>
+<div class="btns"><a class="btn p mag" href="#work" data-cur="go">See the work ↓</a><a class="btn mag" href="#hi" data-cur="hi">Say hi (it’s a chat)</a></div>
+<div class="roles mono"><span>Frontend developer</span><span>UX designer</span><span>Founder</span></div>
+</div></section>
+<section id="work"><div class="wrap"><div class="mono">01 — Selected work</div><h2>Poke it. <em>See what broke.</em></h2><p class="lead">Every project has a behind-the-scenes side. Click a card for the sketch, the mistake and the fix.</p><div class="grid" id="cards"></div></div></section>
+<section id="about"><div class="wrap"><div class="mono">02 — About, in boxes</div><h2>The <em>unofficial</em> résumé.</h2><p class="lead">What I’m like when I’m not in a Figma file.</p>
+<div class="bento">
+<div class="t me"><button class="seal" id="seal" aria-label="CS monogram">CS.</button><h3>Hello</h3><p class="big">I’m Chethan — I design it, build it, then ship it under my own banner.</p><p>Founder of Mythical Studios and Nameless Labs. I like products with real functionality and details people feel but can’t name.</p></div>
+<div class="t w2"><h3>Daily toolkit</h3><div class="chips"><span>Figma</span><span>HTML/CSS</span><span>JavaScript</span><span>Next.js</span><span>Supabase</span><span>Electron</span><span>Discord.js</span><span>Claude</span></div></div>
+<div class="t"><h3>On repeat <em class="ph">edit me</em></h3><div class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div><strong>Your playlist or podcast here</strong></div>
+<div class="t"><h3>Local time</h3><div class="time" id="clock">--:--</div><p style="margin:6px 0 0">India · building things</p></div>
+<div class="t hot w2"><h3>Hot take</h3><q id="take"></q><button type="button" id="more">Another one →</button></div>
+<div class="t w2"><h3>Currently building</h3><p style="margin:0">Mythical Studios, Nameless Labs and a few honest, early-stage experiments. Labelled as such.</p></div>
+</div></div></section>
+<section id="hi"><div class="wrap"><div class="mono">03 — Contact</div><h2>Skip the form. <em>Just chat.</em></h2><p class="lead">Answer a few quick questions and I’ll turn it into a message you can send.</p>
+<div class="chat"><header>Chethan · usually replies fast</header><div id="log" role="log" aria-live="polite" aria-label="Conversation"></div><div class="dock" id="dock"></div></div></div></section>
+</main>
+<footer><div class="wrap fi"><span>© <span id="yr"></span> Chethan Sunkan · Built with zero frameworks</span><span><a href="https://github.com/Vexedhere" target="_blank" rel="noreferrer">GitHub ↗</a> <button type="button" id="secret" aria-label="Secret button">·</button></span></div></footer>
+<div class="cur" id="cur" aria-hidden="true"></div><div id="toast" role="status"></div>
+<script>
+const $=s=>document.querySelector(s),EMAIL="";/* put your email here to enable "Send by email" */
+const calm=matchMedia("(prefers-reduced-motion:reduce)").matches;
+// mood
+const M=[["light","☕ Calm","Frontend developer, UX designer and founder. I make interfaces that don’t need a manual — then, being a founder, I write the manual anyway."],["zap","⚡ Zap","LOUDER! Same developer, same designer, same founder — now with 40% more exclamation marks!!"],["dark","🌙 Night","Night mode: where the best bugs get fixed and the worst ones get created."]];
+let mi;try{mi=M.findIndex(m=>m[0]===localStorage.getItem("mood"))}catch(e){mi=-1}if(mi<0)mi=matchMedia("(prefers-color-scheme:dark)").matches?2:0;
+function mood(){const m=M[mi],n=M[(mi+1)%3];document.documentElement.dataset.theme=m[0];$("#sub").textContent=m[2];$("#mood").textContent=m[1];$("#mood").setAttribute("aria-label","Mood: "+m[1].slice(2)+". Switch to "+n[1].slice(2));try{localStorage.setItem("mood",m[0])}catch(e){}}
+$("#mood").onclick=()=>{mi=(mi+1)%3;mood()};mood();
+// projects
+const sk=[`<path d="M10 10h180v18H10zM10 40h54v58H10zM73 40h54v58H73zM136 40h54v58H136z"/><path class="f" d="M20 78h34v12H20z"/>`,`<path d="M10 10h50v98H10zM72 10h118v98H72z"/><path d="M84 28h60v16H84zM120 56h60v16h-60z"/><path class="f" d="M84 84h50v14H84z"/>`,`<path d="M10 10h60v16H10zM76 10h60v16H76zM10 26h180v82H10zM20 36h130v14H20z"/><path class="f" d="M160 36h20v14h-20z"/>`,`<circle cx="50" cy="55" r="26"/><circle cx="130" cy="40" r="20"/><circle class="f" cx="150" cy="86" r="14"/><path d="M74 48l36-6M70 76l66 10"/>`];
+const P=[["Mythical Store","Storefront","A store for Minecraft ranks, schematics and bundles, with a catalogue and admin workflow.","The first checkout had too many steps and players bailed halfway. I assumed they wanted every option up front.","Cut checkout to two steps and moved the extras behind the cart.",[["Open store","https://store.mythicalstudios.online"],["Repo","https://github.com/Vexedhere/EmberForge"]]],
+["NamelessAI","AI workspace","Chat, Agent Mode, voice, PDF Studio and provider routing in one calm workspace.","v1 put every feature in one sidebar. It was powerful and impossible to scan.","Regrouped around tasks instead of tools and hid the advanced bits until needed.",[["Open app","https://app.namlesslabs.in.net"],["Repo","https://github.com/Vexedhere/namelessai"]]],
+["VISTA Browser","Desktop app","A standalone Windows browser on Electron and Chromium, with native tabs and an address bar.","Early tabs were heavy and sluggish, because every tab was treated like its own app.","Slimmed the tab model and shipped it honestly as an early preview.",[["Repo & releases","https://github.com/Vexedhere/vista"]]],
+["Kinetiq","Community concept","A hub for guilds, chat, voice lounges and synchronized video theatres.","I fell in love with the idea before validating it, so it stayed a scaffold.","Labelled it a prototype and wrote down the one question to answer before building more.",[["Repo","https://github.com/Vexedhere/kinetiq"]]]];
+$("#cards").innerHTML=P.map((p,i)=>`<article class="card" id="c${i}"><button class="top" type="button" aria-expanded="false" aria-controls="p${i}" data-cur="open"><span class="sk"><svg viewBox="0 0 200 118" aria-hidden="true">${sk[i]}</svg></span><span class="meta"><span class="tag mono">${p[1]}</span><h3>${p[0]}</h3><p>${p[2]}</p></span><span class="plus" aria-hidden="true">+</span></button><div class="panel" id="p${i}" inert><div class="inner"><div><h4>Behind the scenes <em class="ph">sample note — edit me</em></h4><p><b>What went wrong:</b> ${p[3]}</p><p><b>What I changed:</b> ${p[4]}</p><div class="links">${p[5].map(l=>`<a href="${l[1]}" target="_blank" rel="noreferrer">${l[0]} ↗</a>`).join("")}</div></div></div></div></article>`).join("");
+document.querySelectorAll(".top").forEach(b=>b.onclick=()=>{const c=b.closest(".card"),o=c.classList.toggle("open");b.setAttribute("aria-expanded",o);c.querySelector(".panel").inert=!o});
+// bento
+const T=["Dark mode is a feature, not a personality.","Most “minimal” design is just unfinished design.","If your UI needs a tutorial, it needs a redesign.","Animation should explain, not decorate.","Every dashboard is anxiety with charts."];let ti=0;
+const tk=()=>{$("#take").textContent=T[ti]};tk();$("#more").onclick=()=>{ti=(ti+1)%T.length;tk()};
+const clk=()=>{$("#clock").textContent=new Intl.DateTimeFormat("en-IN",{timeZone:"Asia/Kolkata",hour:"2-digit",minute:"2-digit"}).format(new Date())};clk();setInterval(clk,30000);
+$("#yr").textContent=new Date().getFullYear();
+// easter egg
+function toast(t){const e=$("#toast");e.textContent=t;e.classList.add("show");setTimeout(()=>e.classList.remove("show"),3600)}
+function egg(){toast("You found it. Free high-five 🖐 (and yes, I read the console.)");console.log("%c✦ hi, curious human.","font:700 16px monospace;color:#c9461f");if(calm)return;for(let i=0;i<46;i++){const s=document.createElement("span");s.className="cf";s.textContent="✦★✺❤⚡"[i%5];s.style.cssText=`left:${Math.random()*100}vw;--x:${(Math.random()-.5)*200}px;--r:${Math.random()*720}deg;animation-delay:${Math.random()*.6}s`;document.body.append(s);setTimeout(()=>s.remove(),3400)}}
+let n=0,t0;$("#seal").onclick=()=>{n++;clearTimeout(t0);t0=setTimeout(()=>n=0,1500);if(n>=5){n=0;egg()}};$("#secret").onclick=egg;
+const K="ArrowUp,ArrowUp,ArrowDown,ArrowDown,ArrowLeft,ArrowRight,ArrowLeft,ArrowRight,b,a";let ks=[];addEventListener("keydown",e=>{ks.push(e.key);ks=ks.slice(-10);if(ks.join()===K)egg()});
+// chat
+const log=$("#log"),dock=$("#dock"),D={};
+function say(t,mine){const d=document.createElement("div");d.className="msg "+(mine?"mine":"bot");d.textContent=t;log.append(d);log.scrollTop=log.scrollHeight}
+function bot(t,next){const d=document.createElement("div");d.className="msg bot dots";d.innerHTML="<span></span><span></span><span></span>";d.setAttribute("aria-label","typing");log.append(d);log.scrollTop=log.scrollHeight;setTimeout(()=>{d.remove();say(t);next&&next()},calm?0:700)}
+function chips(list){dock.innerHTML=list.map(l=>`<button type="button">${l}</button>`).join("");dock.querySelectorAll("button").forEach(b=>b.onclick=()=>{D.kind=b.textContent;say(b.textContent,1);dock.innerHTML="";step1()});dock.firstChild.focus({preventScroll:true})}
+function ask(ph,cb){dock.innerHTML=`<input aria-label="${ph}" placeholder="${ph}" autocomplete="off"><button class="go" type="button">Send</button>`;const i=dock.querySelector("input"),go=()=>{const v=i.value.trim();if(!v)return i.focus();say(v,1);dock.innerHTML="";cb(v)};dock.querySelector(".go").onclick=go;i.onkeydown=e=>{if(e.key==="Enter")go()};i.focus({preventScroll:true})}
+function start(){log.innerHTML="";bot("Hey 👋 I’m Chethan. What brings you here?",()=>chips(["Hire me","Build something together","Just saying hi"]))}
+function step1(){bot("Love it. Tell me a bit about it — the more specific, the better.",()=>ask("What’s the idea or role?",v=>{D.msg=v;bot("Got it. Last one: your name and the best way to reach you?",()=>ask("Name + email or handle",v=>{D.who=v;done()}))}))}
+function done(){const msg=`Hi Chethan — ${D.kind}.\n\n${D.msg}\n\n— ${D.who}`;bot("Perfect, that’s a clear message. Copy it or send it over:",()=>{dock.innerHTML=`<button class="go" type="button" id="cp">Copy message</button>${EMAIL?`<a href="mailto:${EMAIL}?subject=${encodeURIComponent("Hello from your portfolio")}&body=${encodeURIComponent(msg)}">Send by email</a>`:""}<a href="https://github.com/Vexedhere" target="_blank" rel="noreferrer">GitHub ↗</a><button type="button" id="re">Start over</button>`;$("#cp").onclick=async()=>{try{await navigator.clipboard.writeText(msg);toast("Copied. Paste it anywhere!")}catch(e){toast("Couldn’t copy — select the text in the chat instead.")}};$("#re").onclick=start})}
+start();
+// cursor + magnets (fine pointers only)
+if(matchMedia("(pointer:fine)").matches&&!calm){const c=$("#cur");let x=0,y=0,tx=0,ty=0;addEventListener("pointermove",e=>{tx=e.clientX;ty=e.clientY;c.classList.add("on");const el=e.target.closest("[data-cur]");c.classList.toggle("big",!!el);c.textContent=el?el.dataset.cur:""});document.addEventListener("pointerleave",()=>c.classList.remove("on"));(function f(){x+=(tx-x)*.2;y+=(ty-y)*.2;c.style.transform=`translate(${x}px,${y}px)`;requestAnimationFrame(f)})();
+document.querySelectorAll(".mag").forEach(b=>{b.addEventListener("pointermove",e=>{const r=b.getBoundingClientRect();b.style.transform=`translate(${(e.clientX-r.left-r.width/2)*.22}px,${(e.clientY-r.top-r.height/2)*.3}px)`});b.addEventListener("pointerleave",()=>b.style.transform="")});}
+</script>
+</body></html>
