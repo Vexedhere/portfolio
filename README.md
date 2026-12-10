@@ -1,16 +1,24 @@
 # Chethan Sunkan — Portfolio
 
-A minimal-luxury personal portfolio for Chethan Sunkan, built as a lightweight, responsive static website.
+A responsive personal portfolio for Chethan Sunkan, built as a lightweight static website with an editorial minimal-luxury visual system.
+
+## What is featured
+
+- **Mythical Studios:** the store, studio hub, Mythical Network portal, Mythical Collection, Mythical Launcher, Mythical SMP, VISTA Browser, Inspire Realm, Astral Network and related storefront builds.
+- **Nameless Labs:** NamelessAI, desktop builds, provider variants, membership and admin repositories.
+- **Independent builds:** SparkAgent and its web/pricing/admin surfaces, Spark VideoGen, Craftora, Kinetiq, TitanBot, Family Tree and utility projects.
+
+Only repositories with actual project files and an identifiable product or purpose are listed. Empty repositories, generic starter templates, duplicate snapshots and unrelated personal material are not presented as portfolio projects. Prototype and alternate builds are labelled accordingly.
 
 ## Features
 
-- Editorial typography and warm ivory / graphite palette
-- Animated hero identity mark and subtle motion
-- Scroll-triggered section reveals
-- Responsive project cards and mobile navigation
-- Light / dark theme toggle (saved in local storage)
+- Warm ivory / graphite palette with an optional dark theme
+- Animated orbital hero identity and subtle motion
+- Scroll-triggered reveals and responsive navigation
+- Searchable project directory with category filters
+- Direct links to project repositories and known product destinations
 - Reduced-motion accessibility support
-- No build step or framework dependency
+- No framework or build step required
 
 ## Run locally
 
@@ -23,10 +31,4 @@ Open `index.html` in a browser, or serve the folder with any static web server.
 3. Select **main** and **/(root)**, then save.
 4. Wait for GitHub Pages to publish the site.
 
-## Personalize before sharing
-
-- Add a real contact email or preferred contact method in the contact section if desired.
-- Replace or expand the project descriptions with verified launch details, screenshots and outcomes.
-- Add social profile links when ready.
-
-The page intentionally avoids invented metrics, awards, employment history or testimonials.
+The portfolio does not invent contact details, client names, awards, metrics or employment history. Add a verified contact method and project screenshots when ready.
