@@ -125,6 +125,64 @@ footer{border-top:1px solid color-mix(in srgb,var(--ink) 14%,transparent)}
 @media(max-width:760px){.hero-grid{grid-template-columns:1fr;gap:48px}.hero-copy{order:0}.portrait-stage{width:min(78%,360px);order:1}.float-chip.one{left:-10%}.float-chip.two{right:-10%}.hero{padding-top:65px}.roles{margin-top:24px}section{padding:76px 0}}
 @media(max-width:460px){.portrait-stage{width:86%}.float-chip{font-size:9px;padding:9px 11px}.hero{padding-bottom:72px}.bar{height:66px}}
 
+
+/* IMMERSIVE CHE THAN PORTFOLIO */
+:root{--bg:#08090d;--paper:#10121a;--card:#11141d;--ink:#f5f5fa;--muted:#a1a5b5;--acc:#a78bfa;--acc2:#6d5ce8;--sh:0 18px 55px #0008}
+body{background:radial-gradient(ellipse at 80% 12%,#35216b33,transparent 34%),radial-gradient(ellipse at 4% 42%,#193a5030,transparent 32%),#08090d;color:#f5f5fa}
+body:after{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.14;background-image:linear-gradient(#ffffff08 1px,transparent 1px),linear-gradient(90deg,#ffffff08 1px,transparent 1px);background-size:58px 58px;mask-image:linear-gradient(to bottom,#000,transparent 78%)}
+header{background:#090a10dd;backdrop-filter:blur(22px);border-bottom:1px solid #ffffff16}
+.logo{font:700 23px 'Space Grotesk';letter-spacing:-.08em}.logo i{color:#a78bfa}
+nav a{border-radius:999px;color:#c6c8d3}nav a:hover{border-color:#ffffff24;background:#ffffff0b}
+.mood{border:1px solid #ffffff25;background:#151722;border-radius:999px;box-shadow:none;color:#eee}
+.hero{min-height:calc(100svh - 66px);display:flex;align-items:center;padding:72px 0 86px;position:relative;overflow:hidden}
+.hero-shell{display:grid;grid-template-columns:1.03fr .97fr;align-items:center;gap:30px;position:relative;z-index:1}
+.hero-copy{position:relative;z-index:2;padding:30px 0}
+.hero .pill{background:#151722;border:1px solid #ffffff20;border-radius:999px;color:#d5d1e5;padding:9px 15px;margin-bottom:36px}
+.status-dot{width:7px;height:7px;background:#8cf0bd;border-radius:50%;box-shadow:0 0 16px #8cf0bd;display:inline-block}
+.hero-kicker{color:#a78bfa;letter-spacing:.28em;margin:0 0 18px}
+.hero h1{font:700 clamp(68px,9.4vw,130px)/.84 'Space Grotesk';letter-spacing:-.095em;margin:0 0 30px}
+.hero h1 em{font-style:normal;color:transparent;background:linear-gradient(110deg,#fff 5%,#c4b5fd 45%,#8b5cf6 90%);background-clip:text;-webkit-background-clip:text;filter:drop-shadow(0 8px 36px #8b5cf633);transform:none}
+.hero-sub{font-size:clamp(19px,2.1vw,25px);line-height:1.5;color:#b8bbca;min-height:4.5em;max-width:560px}
+.typeword{color:#fff;font-weight:700}.type-caret{color:#a78bfa;animation:blink .8s steps(2) infinite}@keyframes blink{50%{opacity:0}}
+.hero .btn{border:1px solid #ffffff24;border-radius:14px;background:#171a25;color:#f6f4ff;box-shadow:0 10px 30px #0005;padding:15px 22px}
+.hero .btn.p{background:linear-gradient(120deg,#8b5cf6,#6d5ce8);border-color:#a78bfa;color:#fff;box-shadow:0 12px 35px #8058ed44}
+.hero .btn:hover{box-shadow:0 0 0 5px #a78bfa20,0 18px 42px #0008;transform:translateY(-3px)}
+.hero .roles{margin-top:30px;gap:9px}.hero .roles span{border:1px solid #ffffff20;border-radius:999px;color:#c6c8d3;background:#ffffff06;padding:7px 13px}
+.hero-proof{display:flex;align-items:center;gap:12px;margin-top:52px;color:#777d91;font-size:9px;letter-spacing:.18em}.proof-line{width:38px;height:1px;background:#8b5cf6}
+.hero-visual{height:min(690px,76vw);min-height:510px;position:relative;display:grid;place-items:center;isolation:isolate}
+.portrait-glow{position:absolute;width:75%;height:72%;border-radius:50%;background:radial-gradient(ellipse,#8355ed55 0%,#4c2a9b25 40%,transparent 72%);filter:blur(32px);animation:glowbeat 5s ease-in-out infinite}
+@keyframes glowbeat{50%{transform:scale(1.12);opacity:.7}}
+.portrait-orbit{position:absolute;border:1px solid #bda9ff22;border-radius:50%;transform:rotate(-24deg)}
+.orbit-one{width:94%;height:68%;animation:orbit 22s linear infinite}.orbit-two{width:108%;height:82%;border-style:dashed;opacity:.55;animation:orbit 34s linear infinite reverse}
+@keyframes orbit{to{transform:rotate(336deg)}}
+.portrait-frame{width:min(78%,420px);height:min(90%,590px);position:relative;z-index:1;border-radius:220px 220px 42px 42px;padding:9px;background:linear-gradient(145deg,#e4d7ff,#8058ed 35%,#25203d 70%,#c4b5fd);box-shadow:0 30px 100px #000a,0 0 75px #8b5cf633;transform:rotate(2deg);animation:portraitFloat 7s ease-in-out infinite}
+@keyframes portraitFloat{50%{transform:translateY(-13px) rotate(-1deg)}}
+.hero-portrait{width:100%;height:100%;object-fit:cover;object-position:center 20%;display:block;border-radius:214px 214px 34px 34px;filter:saturate(.92) contrast(1.03)}
+.portrait-shine{position:absolute;inset:9px;border-radius:214px 214px 34px 34px;pointer-events:none;background:linear-gradient(120deg,#ffffff30,transparent 32%,transparent 68%,#a78bfa12)}
+.float-card{position:absolute;z-index:3;display:flex;align-items:center;gap:11px;padding:13px 16px;border:1px solid #ffffff24;background:#11131edb;backdrop-filter:blur(18px);border-radius:16px;box-shadow:0 16px 45px #0008;animation:cardDrift 6s ease-in-out infinite}
+.float-card b,.float-card small{display:block}.float-card b{font:500 9px 'DM Mono';letter-spacing:.16em;color:#aaaec1}.float-card small{font-size:13px;color:#fff;margin-top:3px}
+.float-icon{width:33px;height:33px;border-radius:11px;background:#8b5cf626;color:#c4b5fd;display:grid;place-items:center;font-size:20px}
+.float-top{top:15%;left:-2%}.float-bottom{bottom:14%;right:-1%;animation-delay:-3s}
+@keyframes cardDrift{50%{transform:translateY(-9px)}}
+.live-pulse{width:9px;height:9px;border-radius:50%;background:#79e6ad;box-shadow:0 0 0 6px #79e6ad18,0 0 16px #79e6ad}
+.portrait-index{position:absolute;bottom:3%;left:7%;color:#85819d;letter-spacing:.22em}
+section:not(.hero){border-top:1px solid #ffffff15;position:relative;z-index:1}
+h2{font-family:'Space Grotesk';font-weight:700;letter-spacing:-.07em}h2 em{font-style:normal;color:#a78bfa}.lead{color:#9ea3b7}
+.card,.t,.chat{background:linear-gradient(145deg,#151824,#0f1119);border:1px solid #ffffff18;border-radius:22px;box-shadow:0 18px 50px #0005}
+.card:hover{transform:translateY(-7px);box-shadow:0 25px 65px #0008,0 0 0 1px #a78bfa55}
+.sk{background:linear-gradient(145deg,#1d2030,#11131d);border-bottom:1px solid #ffffff16}.sk *{stroke:#c4b5fd}.sk .f{fill:#8b5cf6}
+.meta h3{font-family:'Space Grotesk';letter-spacing:-.04em}.meta p,.inner p{color:#aeb2c1}
+.plus{border:1px solid #ffffff24;border-radius:10px;background:#1a1d2a;color:#c4b5fd}.inner>div{border-top:1px dashed #ffffff24}.ph{background:#3c2b6d;color:#d8ccff}
+.t{box-shadow:0 18px 50px #0005}.t h3{color:#969bb0}.me{background:linear-gradient(145deg,#4b338d,#21183c);border-color:#9c7bfa66}.me h3{color:#d5c8ff}
+.seal{border-color:#c4b5fd;background:#ffffff0b}.chips span{border:1px solid #ffffff24;color:#d7d8e1}.chips span:hover{background:#8058ed}
+.hot{background:linear-gradient(145deg,#613bc1,#35216b);border-color:#a78bfa66}.hot h3{color:#e0d5ff}.hot button{border:1px solid #ffffff35;border-radius:999px;background:#fff;color:#251744}
+.chat{overflow:hidden}.chat header{background:#171a27;border-bottom:1px solid #ffffff18}.msg{border:1px solid #ffffff20}.bot{background:#1a1d2a}.mine{background:#6d4bd2}
+.dock{border-top:1px solid #ffffff18}.dock input{border:1px solid #ffffff24;border-radius:12px;background:#0b0d14}.dock button,.dock a{border:1px solid #ffffff24;border-radius:12px;background:#171a27}.dock .go{background:#7652dd}
+footer{border-top:1px solid #ffffff18;position:relative;z-index:1}#toast{border:1px solid #ffffff24;border-radius:14px;background:#171a27}
+@media(max-width:850px){.hero-shell{grid-template-columns:1fr;gap:5px}.hero-copy{padding:25px 0 0}.hero-visual{height:590px;min-height:0;margin-top:0}.portrait-frame{height:90%;width:min(70%,390px)}.hero-proof{margin-top:34px}}
+@media(max-width:560px){.hero{padding:48px 0 65px}.hero h1{font-size:clamp(64px,17vw,92px)}.hero-visual{height:470px;margin:0 -10px}.portrait-frame{width:min(76%,330px);height:88%}.float-top{left:0;top:13%}.float-bottom{right:0;bottom:10%}.float-card{padding:10px 12px}.hero-proof{font-size:8px}.hero .roles{margin-top:22px}}
+@media(prefers-reduced-motion:reduce){.portrait-frame,.portrait-glow,.portrait-orbit,.float-card{animation:none!important}}
+
 </style>
 </head>
 <body>
@@ -132,12 +190,23 @@ footer{border-top:1px solid color-mix(in srgb,var(--ink) 14%,transparent)}
 <a class="skip" href="#work">Skip to work</a>
 <header><div class="wrap bar"><a class="logo" href="#top">chethan<i>.</i></a><nav aria-label="Main"><a href="#work">Work</a><a href="#about">About</a><a href="#hi">Say hi</a><a href="https://github.com/Vexedhere" target="_blank" rel="noreferrer">GitHub ↗</a><button class="mood" id="mood" type="button"></button></nav></div></header>
 <main id="top">
-<section class="hero" style="border:0"><div class="wrap hero-grid">
-<div class="hero-copy"><p class="pill mono">Available for select collaborations</p>
-<h1>Building ideas<br>into <em>real things.</em></h1>
-<p class="sub" id="sub"></p>
-<div class="btns"><a class="btn p mag" href="#work" data-cur="go">See the work ↓</a><a class="btn mag" href="#hi" data-cur="hi">Say hi (it’s a chat)</a></div>
-<p class="type-line">CURRENTLY: <strong id="typeRole">Developer</strong><i class="type-caret"></i></p><div class="roles mono"><span>Developer</span><span>Founder</span><span>Creator</span></div></div><aside class="portrait-stage" aria-label="Portrait of Chethan Sunkan"><div class="portrait-glow"></div><div class="portrait-frame"><img src="assets/chethan-portrait.webp" alt="Chethan Sunkan, developer and creator" fetchpriority="high"><div class="portrait-label"><strong>Chethan Sunkan</strong><span>CS. / 2026</span></div></div><span class="float-chip one">✳ PRODUCT BUILDER</span><span class="float-chip two">✦ SHIPPING IDEAS →</span></aside></div></section>
+<section class="hero" style="border:0"><div class="wrap hero-shell">
+<div class="hero-copy">
+<p class="pill mono"><span class="status-dot"></span> Independent creator · India</p>
+<p class="hero-kicker mono">DESIGNING THE NEXT THING</p>
+<h1>Hey, I’m<br><em>Chethan.</em></h1>
+<p class="sub hero-sub">I build <span class="typeword" id="typeword">digital experiences</span><span class="type-caret">|</span><br>that feel a little ahead of their time.</p>
+<div class="btns"><a class="btn p mag" href="#work" data-cur="explore">Explore my work ↗</a><a class="btn mag" href="#hi" data-cur="connect">Let’s talk ↗</a></div>
+<div class="roles mono"><span>Developer</span><span>Founder</span><span>Creator</span></div>
+<div class="hero-proof"><span class="proof-line"></span><span class="mono">BUILDING WITH INTENT. SHIPPING WITH PURPOSE.</span></div>
+</div>
+<div class="hero-visual">
+<div class="portrait-orbit orbit-one"></div><div class="portrait-orbit orbit-two"></div><div class="portrait-glow"></div>
+<div class="portrait-frame"><img class="hero-portrait" src="assets/chethan-portrait.webp" alt="Chethan Sunkan taking a mirror selfie" fetchpriority="high"><div class="portrait-shine"></div></div>
+<div class="float-card float-top"><span class="float-icon">✳</span><span><b>CREATIVE MIND</b><small>Ideas → reality</small></span></div>
+<div class="float-card float-bottom"><span class="live-pulse"></span><span><b>AVAILABLE FOR</b><small>Cool collaborations</small></span></div>
+<div class="portrait-index mono">CS / 001</div>
+</div></div></section>
 <section id="work"><div class="wrap"><div class="mono">01 — Selected work</div><h2>Poke it. <em>See what broke.</em></h2><p class="lead">Every project has a behind-the-scenes side. Click a card for the sketch, the mistake and the fix.</p><div class="grid" id="cards"></div></div></section>
 <section id="about"><div class="wrap"><div class="mono">02 — About, in boxes</div><h2>The <em>unofficial</em> résumé.</h2><p class="lead">What I’m like when I’m not in a Figma file.</p>
 <div class="bento">
@@ -191,6 +260,7 @@ function start(){log.innerHTML="";bot("Hey 👋 I’m Chethan. What brings you h
 function step1(){bot("Love it. Tell me a bit about it — the more specific, the better.",()=>ask("What’s the idea or role?",v=>{D.msg=v;bot("Got it. Last one: your name and the best way to reach you?",()=>ask("Name + email or handle",v=>{D.who=v;done()}))}))}
 function done(){const msg=`Hi Chethan — ${D.kind}.\n\n${D.msg}\n\n— ${D.who}`;bot("Perfect, that’s a clear message. Copy it or send it over:",()=>{dock.innerHTML=`<button class="go" type="button" id="cp">Copy message</button>${EMAIL?`<a href="mailto:${EMAIL}?subject=${encodeURIComponent("Hello from your portfolio")}&body=${encodeURIComponent(msg)}">Send by email</a>`:""}<a href="https://github.com/Vexedhere" target="_blank" rel="noreferrer">GitHub ↗</a><button type="button" id="re">Start over</button>`;$("#cp").onclick=async()=>{try{await navigator.clipboard.writeText(msg);toast("Copied. Paste it anywhere!")}catch(e){toast("Couldn’t copy — select the text in the chat instead.")}};$("#re").onclick=start})}
 start();
+(()=>{const el=document.getElementById('typeword');if(!el)return;const words=['digital experiences','useful products','bold interfaces','ideas into reality','things that matter'];let wi=0,ci=words[0].length,del=true;const tick=()=>{const w=words[wi];if(del){ci--;if(ci<=0){del=false;setTimeout(tick,450);return}}else{ci++;if(ci>=w.length){del=true;wi=(wi+1)%words.length;setTimeout(tick,1450);return}}el.textContent=w.slice(0,ci);setTimeout(tick,del?42:72)};setTimeout(tick,1700)})();
 // cursor + magnets (fine pointers only)
 if(matchMedia("(pointer:fine)").matches&&!calm){const c=$("#cur");let x=0,y=0,tx=0,ty=0;addEventListener("pointermove",e=>{tx=e.clientX;ty=e.clientY;c.classList.add("on");const el=e.target.closest("[data-cur]");c.classList.toggle("big",!!el);c.textContent=el?el.dataset.cur:""});document.addEventListener("pointerleave",()=>c.classList.remove("on"));(function f(){x+=(tx-x)*.2;y+=(ty-y)*.2;c.style.transform=`translate(${x}px,${y}px)`;requestAnimationFrame(f)})();
 document.querySelectorAll(".mag").forEach(b=>{b.addEventListener("pointermove",e=>{const r=b.getBoundingClientRect();b.style.transform=`translate(${(e.clientX-r.left-r.width/2)*.22}px,${(e.clientY-r.top-r.height/2)*.3}px)`});b.addEventListener("pointerleave",()=>b.style.transform="")});}
